@@ -12,4 +12,4 @@ Here are some resources to get you started
 [Linear Solvers](https://github.com/African-Robotics-Unit/.github/wiki/Linear-Solvers)  
 [Learning Links](https://github.com/African-Robotics-Unit/.github/wiki/Learning-Links)  
 [Git Cheatsheet](https://github.com/African-Robotics-Unit/.github/wiki/Git-Cheatsheet)  
-
+[Newcomers Guide](https://github.com/African-Robotics-Unit/.github/wiki/Newcomers-Guide)  
